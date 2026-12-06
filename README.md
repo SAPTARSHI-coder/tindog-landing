@@ -17,11 +17,11 @@
 
 ---
 
-## 📖 Overview
+## Overview
 
 TinDog is a Tinder-style product landing page built with HTML5, Bootstrap 5.3, and custom CSS3. It layers an animated linear-gradient hero and footer theme over responsive Bootstrap grid rows, testimonial blocks, press badges, and tiered subscription pricing cards.
 
----
+## Tech Stack
 
 ## ✨ Key Features
 
@@ -41,9 +41,7 @@ TinDog is a Tinder-style product landing page built with HTML5, Bootstrap 5.3, a
 | **Bootstrap 5.3 (CDN)** | Fluid grid (`row-cols-*`, `flex-lg-row-reverse`), cards, buttons, and spacing utilities |
 | **CSS3** | Animated `.gradient-background`, `.icon-square`, and circular `.profile-img` styling |
 
----
-
-## 📂 Project Structure
+## Repository Structure
 
 ```text
 tindog-landing/
@@ -68,5 +66,8 @@ tindog-landing/
 ---
 
 <div align="center">
-  <p><em>Designed and developed with ❤️ by <a href="https://github.com/SAPTARSHI-coder">Saptarshi Sadhu</a></em></p>
+  Built by <a href="https://saptarshisadhu.in"><strong>Saptarshi Sadhu</strong></a> ·
+  <a href="https://github.com/SAPTARSHI-coder">GitHub</a> ·
+  <a href="https://orcid.org/0009-0009-7505-1973">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/saptarshi-sadhu/">LinkedIn</a>
 </div>
