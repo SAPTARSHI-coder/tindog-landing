@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Bootstrap_5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </div>
@@ -7,38 +7,39 @@
 <h1 align="center">🐾 TinDog Landing Page</h1>
 
 <p align="center">
-  <strong>A premium, responsive marketing landing page for a fictional dog social networking app.</strong><br>
-  Designed to demonstrate modern layout techniques, custom theming, and Bootstrap 5 mastery.
+  <strong>A responsive marketing landing page for a fictional dog social networking app.</strong><br>
+  Demonstrating Bootstrap 5 grid composition, custom animated gradient theming, and responsive marketing UI.
 </p>
 
 <p align="center">
-  <a href="https://tindog-landing.vercel.app/"><strong>🔗 View Live Demo</strong></a>
+  <a href="https://tindog-landing-page.coldempire.de"><strong>🔗 View Live Demo</strong></a>
 </p>
 
 ---
 
 ## 📖 Overview
 
-TinDog is a meticulously crafted, Tinder-style app landing page. It showcases a highly polished, fully responsive marketing site built primarily with HTML5 and Bootstrap 5. The project layers custom gradient theming and visual refinements over a structured component-based layout to create a high-end, engaging user experience.
-
-### ✨ Key Features
-
-- **Dynamic Hero Section:** Immersive gradient background with app mockup, bold typography, and direct CTA download buttons (Apple / Google Play).
-- **Benefit-Driven Feature Cards:** Clean, responsive 3-column feature highlights utilizing Bootstrap icons for clear visual communication.
-- **Testimonial & Social Proof:** Centered pull-quote design paired with a circular cropped profile and a responsive media/press logo grid (TechCrunch, Mashable, etc.).
-- **Tiered Pricing Structure:** Beautifully distinct Bootstrap pricing cards offering Chihuahua (Free), Labrador ($15/mo), and Mastiff ($29/mo) plans.
-- **Robust Footer:** Multi-column navigation structure with a seamless gradient transition matching the hero section.
+TinDog is a Tinder-style product landing page built with HTML5, Bootstrap 5.3, and custom CSS3. It layers an animated linear-gradient hero and footer theme over responsive Bootstrap grid rows, testimonial blocks, press badges, and tiered subscription pricing cards.
 
 ---
 
-## 🛠 Tech Stack
+## ✨ Key Features
+
+- **Dynamic Hero Section:** Animated multi-stop gradient background paired with an iPhone app preview and App Store / Google Play CTA buttons
+- **3-Column Feature Highlights:** Responsive `row-cols-lg-3` layout with inline SVG iconography
+- **Testimonial & Press Showcase:** Centered social proof quote, circular dog profile photo, and press logos (`TechCrunch`, `Mashable`, `Business Insider`, `TNW`)
+- **Tiered Pricing Cards:** Responsive Bootstrap pricing cards for **Chihuahua** (Free), **Labrador** ($15/mo), and **Mastiff** ($29/mo)
+- **Multi-Column Footer:** Seamless matching gradient footer with responsive link columns
+
+---
+
+## 🛠️ Tech Stack
 
 | Technology | Implementation Role |
-| :--- | :--- |
-| **HTML5** | Semantic structure and page architecture. |
-| **Bootstrap 5.3** | Core layout engine, grid system (`row-cols-1 row-cols-lg-3`), responsive utilities, and UI components (Cards, Buttons). |
-| **Vanilla CSS3** | Custom gradient theming (`.gradient-background`) and advanced image styling without compromising framework responsiveness. |
-| **Bootstrap Icons** | Scalable vector graphics for iconography. |
+|---|---|
+| **HTML5** | Semantic `<section>` architecture |
+| **Bootstrap 5.3 (CDN)** | Fluid grid (`row-cols-*`, `flex-lg-row-reverse`), cards, buttons, and spacing utilities |
+| **CSS3** | Animated `.gradient-background`, `.icon-square`, and circular `.profile-img` styling |
 
 ---
 
@@ -46,31 +47,23 @@ TinDog is a meticulously crafted, Tinder-style app landing page. It showcases a 
 
 ```text
 tindog-landing/
-├── index.html          # Main application entry point
-├── solution.html       # Reference implementation
+├── index.html             # Main landing page
+├── project_overview.md    # Section-by-section architectural notes
 ├── css/
-│   └── styles.css      # Custom styling & gradient logic
-├── images/             # Product mockups and press assets
-└── goal images/        # Target reference designs
+│   └── style.css          # Custom gradient animation & component styles
+└── images/                # Mockups, dog avatar, and press logos
 ```
 
 ---
 
 ## 🚀 Getting Started
 
-To view the project locally:
-
-1. Clone this repository to your local machine.
-2. Open `index.html` in your preferred modern web browser.
-3. *Note: An active internet connection is required to fetch Bootstrap 5 CSS and Bootstrap Icons via CDN.*
-
----
-
-## 🧠 Architectural Concepts
-
-- **Section-Based Composition:** Logical compartmentalization using semantic `<section id="...">` anchors for scalable navigation.
-- **Fluid Grid System:** Extensive use of Bootstrap's responsive grid (`flex-lg-row-reverse`, `row-cols-md-3`) for flawless viewing across mobile, tablet, and desktop viewports.
-- **Utility-First Override:** Utilizing Bootstrap utilities to define spacing, typography, and layout, while applying selective custom CSS for brand-specific gradients and border-radius override.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/SAPTARSHI-coder/tindog-landing.git
+   cd tindog-landing
+   ```
+2. Open `index.html` in any modern browser (internet access required to load Bootstrap 5 from CDN).
 
 ---
 
